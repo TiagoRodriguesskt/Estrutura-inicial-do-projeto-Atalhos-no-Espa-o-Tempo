@@ -9,7 +9,7 @@ Direita, em cima: o potencial efetivo V(l) = β²/(l² + b0²). O raio só
 pode estar onde V ≤ 1. Se o pico (na garganta) passa de 1, o raio volta.
 
 Direita, embaixo: a matéria que as equações de Einstein exigem.
-A densidade de energia ρc² é NEGATIVA: é a matéria exótica do artigo.
+A densidade de energia pc² é NEGATIVA: é a matéria exótica do artigo.
 
 Controles:
     ↑ / ↓        muda o parâmetro de impacto β (a "mira" do raio)
@@ -56,7 +56,7 @@ PASSOS_POR_QUADRO = 7  # velocidade da animação dos raios
 
 
 # ---------------------------------------------------------------------------
-# Câmera: transforma pontos 3D do funil em pixels da tela
+# Camera: transforma pontos 3D do funil em pixels da tela
 # ---------------------------------------------------------------------------
 class Camera:
     def __init__(self):

@@ -17,3 +17,6 @@ dependencies = [
 # Ainda não é um pacote instalável: só um ambiente compartilhado.
 [tool.uv]
 package = false
+[tool.ruff]
+src = [".", "0*/artigos/*/codigo", "0*/script-do-livro/*"]
+

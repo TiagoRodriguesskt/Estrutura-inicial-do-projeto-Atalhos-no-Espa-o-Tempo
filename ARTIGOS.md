@@ -1,6 +1,6 @@
 # Artigos
 
-As 24 referências do `referencias.bib`, em ordem cronológica de publicação. Cada artigo fica dentro da pasta do **ano de estudo** em que ele é lido.
+As 24 referências principais do `referencias.bib`, em ordem cronológica de publicação. Cada artigo fica dentro da pasta do **ano de estudo** em que ele é lido.
 
 | Artigo | Título | Ano de estudo |
 | --- | --- | --- |
@@ -28,6 +28,21 @@ As 24 referências do `referencias.bib`, em ordem cronológica de publicação. 
 | [`2024-fuchs`](05-fronteira-relatividade-numerica/artigos/2024-fuchs/) | Constant velocity physical warp drive solution | `05-fronteira-relatividade-numerica` |
 | [`2026-barzegar`](05-fronteira-relatividade-numerica/artigos/2026-barzegar/) | General formalism, classification, and demystification of the current warp-drive spacetimes | `05-fronteira-relatividade-numerica` |
 | [`2026-le`](05-fronteira-relatividade-numerica/artigos/2026-le/) | Observer-robust energy condition verification for warp drive spacetimes | `05-fronteira-relatividade-numerica` |
+
+## Extensão: ER = EPR
+
+Artigos sobre a conjectura de que partículas emaranhadas são ligadas por buracos de minhoca. Base para a contribuição própria do Ano 6.
+
+| Artigo | Título | Ano de estudo |
+| --- | --- | --- |
+| [`1935-einstein-rosen`](06-monografia/artigos/1935-einstein-rosen/) | The Particle Problem in the General Theory of Relativity | `06-monografia` |
+| [`1935-einstein-podolsky-rosen`](06-monografia/artigos/1935-einstein-podolsky-rosen/) | Can Quantum-Mechanical Description of Physical Reality Be Considered Complete? | `06-monografia` |
+| [`2013-maldacena-susskind`](06-monografia/artigos/2013-maldacena-susskind/) | Cool horizons for entangled black holes | `06-monografia` |
+| [`2017-gao-jafferis-wall`](06-monografia/artigos/2017-gao-jafferis-wall/) | Traversable wormholes via a double trace deformation | `06-monografia` |
+| [`2022-jafferis`](06-monografia/artigos/2022-jafferis/) | Traversable wormhole dynamics on a quantum processor | `06-monografia` |
+| [`2023-kobrin`](06-monografia/artigos/2023-kobrin/) | Comment on "Traversable wormhole dynamics on a quantum processor" | `06-monografia` |
+| [`2023-jafferis-resposta`](06-monografia/artigos/2023-jafferis-resposta/) | Comment on "Comment on `Traversable wormhole dynamics on a quantum processor'" | `06-monografia` |
+
 
 ## Para compilar um fichamento
 
