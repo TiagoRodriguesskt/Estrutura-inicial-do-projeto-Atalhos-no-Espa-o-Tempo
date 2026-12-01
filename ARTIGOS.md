@@ -43,6 +43,16 @@ Artigos sobre a conjectura de que partículas emaranhadas são ligadas por burac
 | [`2023-kobrin`](06-monografia/artigos/2023-kobrin/) | Comment on "Traversable wormhole dynamics on a quantum processor" | `06-monografia` |
 | [`2023-jafferis-resposta`](06-monografia/artigos/2023-jafferis-resposta/) | Comment on "Comment on `Traversable wormhole dynamics on a quantum processor'" | `06-monografia` |
 
+## Novidades das buscas mensais
+
+Artigos novos encontrados na busca automática de todo dia 30, guardados na pasta do ano em que entram no plano.
+
+| Artigo | Título | Ano de estudo | Busca |
+| --- | --- | --- | --- |
+| [`2026-faulkner`](04-energia-negativa-quantica/artigos/2026-faulkner/) | Proof of the QNEC, without assumptions and under a weight | `04-energia-negativa-quantica` | nov/2026 |
+| [`2026-cataldo`](04-energia-negativa-quantica/artigos/2026-cataldo/) | Casimir-like wormholes | `04-energia-negativa-quantica` | nov/2026 |
+| [`2026-bahiru`](06-monografia/artigos/2026-bahiru/) | ER=EPR and IMP wormholes in quantum gravity | `06-monografia` | nov/2026 |
+| [`2026-anegawa-iizuka`](06-monografia/artigos/2026-anegawa-iizuka/) | A Bound on Wormhole Probing Time from Holographic Multi-Entropy | `06-monografia` | nov/2026 |
 
 ## Para compilar um fichamento
 

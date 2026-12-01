@@ -23,3 +23,8 @@
 - [`2003-krasnikov`](artigos/2003-krasnikov/)
 - [`2004-lobo-visser`](artigos/2004-lobo-visser/)
 - [`2009-finazzi`](artigos/2009-finazzi/)
+
+## Novidades das buscas mensais
+
+- [`2026-cataldo`](artigos/2026-cataldo/) (nov/2026)
+- [`2026-faulkner`](artigos/2026-faulkner/) (nov/2026)

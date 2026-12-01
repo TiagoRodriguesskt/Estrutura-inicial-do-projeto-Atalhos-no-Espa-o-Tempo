@@ -15,11 +15,11 @@ O projeto acompanha a literatura na ordem em que ela foi construída: das métri
 ```
 .
 ├── README.md
-├── ARTIGOS.md                  # índice dos 24 artigos, com o ano de cada um
+├── ARTIGOS.md                  # índice dos artigos, com o ano de cada um
 ├── LICENSE                     # MIT (código)
 ├── pyproject.toml              # dependências Python (um ambiente para todo o projeto)
 ├── uv.lock                     # versões exatas instaladas
-├── referencias.bib             # bibliografia completa (24 referências)
+├── referencias.bib             # bibliografia completa
 ├── o-que-estudar.pdf           # pré-requisitos de matemática, física e computação
 ├── 01-fundamentos/             # uma pasta por ano de estudo
 │   ├── README.md               # metas, livros e marco do ano

@@ -25,3 +25,5 @@ Candidata a tema da contribuição própria: a conjectura de que dois sistemas e
 - [`2022-jafferis`](artigos/2022-jafferis/)
 - [`2023-kobrin`](artigos/2023-kobrin/)
 - [`2023-jafferis-resposta`](artigos/2023-jafferis-resposta/)
+- [`2026-anegawa-iizuka`](artigos/2026-anegawa-iizuka/) (busca de nov/2026)
+- [`2026-bahiru`](artigos/2026-bahiru/) (busca de nov/2026)
