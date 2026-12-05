@@ -49,6 +49,7 @@ Artigos novos encontrados na busca automática de todo dia 30, guardados na past
 
 | Artigo | Título | Ano de estudo | Busca |
 | --- | --- | --- | --- |
+| [`2026-hafemann`](04-energia-negativa-quantica/artigos/2026-hafemann/) | Positive energy theorem with weakened energy conditions and applications in semiclassical gravity | `04-energia-negativa-quantica` | dez/2026 |
 | [`2026-faulkner`](04-energia-negativa-quantica/artigos/2026-faulkner/) | Proof of the QNEC, without assumptions and under a weight | `04-energia-negativa-quantica` | nov/2026 |
 | [`2026-cataldo`](04-energia-negativa-quantica/artigos/2026-cataldo/) | Casimir-like wormholes | `04-energia-negativa-quantica` | nov/2026 |
 | [`2026-bahiru`](06-monografia/artigos/2026-bahiru/) | ER=EPR and IMP wormholes in quantum gravity | `06-monografia` | nov/2026 |

@@ -28,3 +28,4 @@
 
 - [`2026-cataldo`](artigos/2026-cataldo/) (nov/2026)
 - [`2026-faulkner`](artigos/2026-faulkner/) (nov/2026)
+- [`2026-hafemann`](artigos/2026-hafemann/) (dez/2026)
