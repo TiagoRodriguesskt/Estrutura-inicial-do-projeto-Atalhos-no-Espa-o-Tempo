@@ -122,8 +122,7 @@ def desenhar_funil(tela, cam):
         cor = AZUL if l > 0 else LARANJA
         if abs(l) < 1e-9:
             cor = VERDE  # a garganta
-        _polilinha_3d(tela, cam, [(l, 2 * math.pi * k / 72) for k in range(73)], cor,
-                      2 if abs(l) < 1e-9 else 1)
+        _polilinha_3d(tela, cam, [(l, 2 * math.pi * k / 72) for k in range(73)], cor, 2 if abs(l) < 1e-9 else 1)
     # Meridianos
     ls = [math.sinh(-z_max + 2 * z_max * j / 60) for j in range(61)]
     for k in range(24):
