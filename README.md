@@ -41,12 +41,11 @@ O projeto acompanha a literatura na ordem em que ela foi construída: das métri
 
 ## Como usar
 
-**Ambiente Python**
+**Ambiente Python** (gerenciado com [uv](https://docs.astral.sh/uv/))
 
 ```bash
-python -m venv .venv
-source .venv/bin/activate        # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
+uv sync
+uv run python caminho/do/script.py
 ```
 
 **Compilar um fichamento**
